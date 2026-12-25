@@ -1,6 +1,6 @@
 package org.example.java;
-import org.example.config.DBConnection;
 
+import org.example.config.DBConnection;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
