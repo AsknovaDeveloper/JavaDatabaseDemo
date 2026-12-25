@@ -38,4 +38,7 @@ pipeline {
             echo 'BUILD FAILED!'
         }
     }
+    tools {
+        maven 'Maven-3.10.3'
+    }
 }
